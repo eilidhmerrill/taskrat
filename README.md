@@ -6,6 +6,13 @@ This is a [Ratatui] app.
 
 [Ratatui]: https://ratatui.rs
 
+## Build & Run
+
+```bash
+git clone https://github.com/eilidhmerrill/taskrat.git
+cargo run --release
+```
+
 ## Keybinds
 
 ### Default Mode
