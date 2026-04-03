@@ -9,15 +9,15 @@ This is a [Ratatui] app.
 ## Keybinds
 
 ### Default Mode
-**<Enter>** to enter *task create mode*.
-**<Up/Down>** to scroll through tasks.
-**<Space>** to toggle task completion status.
-**<Del>** to delete a task.
-**<q>** to auto-save tasks & exit the app.
+* **\<Enter>** to enter *task create mode*.
+* **\<Up/Down>** to scroll through tasks.
+* **\<Space>** to toggle task completion status.
+* **\<Del>** to delete a task.
+* **\<q>** to auto-save tasks & exit the app.
 
 ### Task Create Mode
-**<Enter>** to save the new task & return to *default mode*.
-**<Esc>** to cancel creating a new task & return to *default mode*.
+* **\<Enter>** to save the new task & return to *default mode*.
+* **\<Esc>** to cancel creating a new task & return to *default mode*.
 
 ## License
 
